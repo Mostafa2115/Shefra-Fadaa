@@ -65,7 +65,6 @@ P = (C − K) mod 26
 | الملف | الوصف |
 |---|---|
 | `vigenere-secret-lab.html` | صفحة الويب التفاعلية — ملف واحد self-contained |
-| `vigenere_cipher_1_3ekp.py` | تنفيذ الشيفرة بلغة Python (تشفير وفك تشفير) |
 
 ## التقنيات
 
